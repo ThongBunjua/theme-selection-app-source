@@ -1,0 +1,39 @@
+
+.app-container {
+  min-height: 100vh; 
+  width: 100%;       
+  
+  display: flex;         
+  justify-content: center; 
+  align-items: center;     
+  
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.content-box {
+  width: 100%;
+  max-width: 400px; 
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+  text-align: center; 
+}
+
+
+.app-container.light {
+  background-color: #f0f2f5; 
+  color: #333333;
+}
+.app-container.light .content-box {
+  background-color: #ffffff;
+  border: 1px solid #e1e4e8;
+}
+
+.app-container.dark {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+.app-container.dark .content-box {
+  background-color: #2d2d2d;
+  border: 1px solid #404040;
+}
